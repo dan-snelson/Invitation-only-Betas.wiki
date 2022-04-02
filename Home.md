@@ -2,6 +2,8 @@
 
 As a follow-up to [Your Internal Beta Test Program: Opt-in, Opt-out via Self Service,](https://github.com/dan-snelson/Internal-Beta-Test-Program/blob/master/README.md) learn how to architect invitation-only betas for your elite testers for when your organization pilots new endpoint security solutions, like [Jamf Protect](https://www.jamf.com/products/jamf-protect/), while maintaining your current offerings.
 
+![You're invited …](https://raw.githubusercontent.com/dan-snelson/Invitation-only-Betas/main/images/invitation_dark_jamf_protect.png)
+
 ---
 
 Please use the **navigation to the right** to learn about configuring an invitation-only beta.
