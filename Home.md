@@ -6,6 +6,13 @@ As a follow-up to [Your Internal Beta Test Program: Opt-in, Opt-out via Self Ser
 
 ---
 
+## Help
+
 Please use the **navigation to the right** to learn about configuring an invitation-only beta.
+
+
+---
+
+## Support
 
 All support for this workflow should be asked by opening an [issue](https://github.com/dan-snelson/Invitation-only-Betas/issues).
