@@ -16,3 +16,10 @@ Please use the **navigation to the right** to learn about configuring an invitat
 ## Support
 
 All support for this workflow should be asked by opening an [issue](https://github.com/dan-snelson/Invitation-only-Betas/issues).
+
+
+---
+
+## Resources
+
+- [Safer Client API interactions in Jamf Pro? (Zapier Example)](https://macnotes.wordpress.com/2022/04/25/safer-client-api-interactions-in-jamf-pro-zapier-example/).
