@@ -22,4 +22,5 @@ All support for this workflow should be asked by opening an [issue](https://gith
 
 ## Resources
 
-- [Safer Client API interactions in Jamf Pro? (Zapier Example)](https://macnotes.wordpress.com/2022/04/25/safer-client-api-interactions-in-jamf-pro-zapier-example/).
+- [Safer Client API interactions in Jamf Pro? (Zapier Example)](https://macnotes.wordpress.com/2022/04/25/safer-client-api-interactions-in-jamf-pro-zapier-example/)
+- [Your Internal Beta Test Program: Opt-in, Opt-out via Self Service | JNUC 2019](https://www.youtube.com/watch?v=AhYPVvO7LwM)
