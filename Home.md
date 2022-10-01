@@ -22,5 +22,6 @@ All support for this workflow should be asked by opening an [issue](https://gith
 
 ## Resources
 
+- [Your Internal Beta Test Program: Opt-in / Opt-out via Self Service (sans Jamf Pro API)](https://snelson.us/2022/10/beta-test-opt-in-opt-out-via-self-service/)
 - [Safer Client API interactions in Jamf Pro? (Zapier Example)](https://macnotes.wordpress.com/2022/04/25/safer-client-api-interactions-in-jamf-pro-zapier-example/)
 - [Your Internal Beta Test Program: Opt-in, Opt-out via Self Service | JNUC 2019](https://www.youtube.com/watch?v=AhYPVvO7LwM)
